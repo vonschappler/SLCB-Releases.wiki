@@ -1,0 +1,1 @@
+[^1]: It's STRONGLY ADVISED to add a blank space after {url} to avoid a broken url creation.
