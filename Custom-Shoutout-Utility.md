@@ -1,3 +1,0 @@
-## Introduction
-
-White stuff here!!!
