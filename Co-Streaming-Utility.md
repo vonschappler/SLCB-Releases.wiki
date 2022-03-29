@@ -17,8 +17,8 @@ It's now time to take a deep look at this script.
 
 This group is responsible for the general settings from the script which will be controlled by the commands (listed and detailed later in this document). Messages, Co-Stream "host", game and casters you are Co-Streaming with can be set here. Below, there are details on each field of this group:
 
-1) Message to send on chat:
-This field is used to define the message the bot will display in chat whenever the specific command to display the url is used or by the auto-message send by the script. Those are the required parameters for this field:
+1) **Message to send on chat:**
+    This field is used to define the message the bot will display in chat whenever the specific command to display the url is used or by the auto-message send by the script. Those are the required parameters for this field:
 ```
     {caster}: this will be replaced by the caster name
     {friends}: this will be replaced by the friends the streamer is streaming with
