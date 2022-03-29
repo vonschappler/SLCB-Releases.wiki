@@ -21,20 +21,21 @@ This group is responsible for the general settings from the script which will be
 
     This field is used to define the message the bot will display in chat whenever the specific command to display the url is used or by the auto-message send by the script. Those are the required parameters for this field:
 
-```
     {caster}: this will be replaced by the caster name
+
     {friends}: this will be replaced by the friends the streamer is streaming with
-    {url}: this will be replaced by the Co-Streaming url created by the script
+
+    {url}[^1]: this will be replaced by the Co-Streaming url created by the script
+
     {game}: this will be replaced by the game being played with {friends}
-```
-> Example of working message:
+
+Example of working message:
 > ```
->    {caster} is playing {game} with {friends} Go check them playing together at {url} !
+>{caster} is playing {game} with {friends} Go check them playing together at {url} !
 >```
 
-**Important:**
-
-        It's STRONGLY ADVISED to add a blank space after {url} to avoid a broken url creation.
+> **Important:**
+> - It's STRONGLY ADVISED to add a blank space after {url} to avoid a broken url creation.
 
 
 2. **Friends you are streaming with:**
@@ -57,11 +58,9 @@ This group is responsible for the general settings from the script which will be
     This field is is part of an experimental feature. It allows the user to enter a custom/not listed Co-Streaming provider for the Co-Stream url creation. The way this field has to be filled will depend on the Co-Stream provider you want to use. If this field is left with the default value or it's not filled at all, the script will set a link with one of the listed providers.
 
 > **NOTES:**
-> ```
 > 1. Due to the huge number of Co-Streaming services out there, there is no way to predict which ones will work correctly with this script.
 > 2. If you have tried any custom provider and it created a broken url, try reverting the settings to any of the listed (and tested) providers.
 > 3. The provider url CANNOT contain the http:// or https:// part of it.
->```
 
 5. **Game to play with friends:**
 
@@ -96,9 +95,10 @@ The user can customize the commands used in chat by this script in this group. T
     This slider is to set user's cooldown of the command defined in **Command to send Co-Strem URL on Chat** to avoid spamming the url in chat. The minimum cooldown allowed goes from 0 to is 15 minutes.
 
 > **NOTES:**
-> ```
 > - Casters, editors, and moderators won't be affected by the user cooldown defined on **User colldown (in minutes)**.
 > - To refrain the permission levels above from "quick" spamming the url it was added a small cooldown of 10 seconds.
-> ```
 
 #### Scripts Commands in Action
+
+
+[^1]: It's STRONGLY ADVISED to add a blank space after {url} to avoid a broken url creation.
