@@ -244,3 +244,11 @@ This section of the script is formed only formed by buttons, as described below:
 4. **Save Settings**
     
     This button, although it's outside the Support group, it's used to save all changes you made in the fields described above.
+
+## Found a bug or have anything to add?
+If you found any bug or have any suggestions SPECIFICALLY to this script, contact me on my e-mail! Please note that if you are going to report a bug, the e-mail needs to contain:
+ - Screenshots with the (possible) bug to be replicated and fixed
+ - Details on all the steps made by the user who found the bug
+ - A copy of the LogFile where the bug was detected
+
+Please note that providing all the information above will help on the fast bug fix and make your inquiry to be attended as fast as possible!
