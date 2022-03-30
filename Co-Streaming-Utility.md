@@ -145,13 +145,13 @@ The user can customize the commands used in chat by this script in this group. T
 >```
 >   !setcogame or !setcogame auto
 >```
-``auto`` MUST be written with no capital letters in order for this to work
+> ``auto`` MUST be written with no capital letters in order for this to work
 >
 > b) Using a new/custom game name:
 >```
 >   !setcogame {game}
 >```
->Everything written after the command will be defined as {game}, so the user don't need to worry about games whose names have multiple words
+>Everything written after the command will be defined as {game}, so the user doesn't need to worry about games whose names have multiple words
 >> **ANSWER:**
 >> The answer for this command will be sent to the user whisper and it will depend on the user's input for this command.
 > - **Updating the Co-Stream "host":**
@@ -225,7 +225,7 @@ This is another self-explanatory group. These settings are here to manage the sc
 >
 > Enable the `Display Scriptlog in the chatbot?` feature ONLY IF you want to perform debugging (or for development reasons). Otherwise, your ChatBot may be overloaded with debug messages.
 
-### 5. ScriptLog Settings:
+### 5. Support:
 <img align="right" width="400" src="https://vonschappler.github.io/img/costream_ui05.png">
 This section of the script is formed only formed by buttons, as described below:
 
